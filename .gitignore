@@ -15,3 +15,9 @@ __pycache__/
 # macOS
 .DS_Store
 
+
+# Fleet security remediation 2026-12-03
+.env
+.env.*
+*.env.bak
+.claude/settings.local.json
